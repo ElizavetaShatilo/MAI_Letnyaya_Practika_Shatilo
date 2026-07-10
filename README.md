@@ -1,0 +1,1 @@
+# MAI_Letnyaya_Practika_Shatilo
